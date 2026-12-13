@@ -1,6 +1,6 @@
 [
 	{
-		"name": "Arm GNU Toolchain 15.3rel2",
+		"name": "Arm GNU Toolchain 16.2rel1",
 		"toolchainFile": "/opt/gcc-arm-none-eabi/gcc-arm-none-eabi.cmake"
 	}
 ]
