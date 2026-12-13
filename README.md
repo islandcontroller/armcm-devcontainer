@@ -6,7 +6,7 @@
 ![Screenshot](scr.PNG)
 
 ### Packages
-* [Arm GNU Toolchain](https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads) Version 16.2rel1
+* [Arm GNU Toolchain](https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads) Version 15.3rel2
 * [SEGGER J-Link Software](https://www.segger.com/downloads/jlink/) Version 10.12
 * [xPack OpenOCD](https://github.com/xpack-dev-tools/openocd-xpack) Version 0.12.0-7
 * [CMake](https://cmake.org/download) Version 4.5.1

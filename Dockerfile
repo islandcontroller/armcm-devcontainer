@@ -44,9 +44,9 @@ RUN ln -s ${DOTNET_INSTALL_DIR}/dotnet-info.sh ${DOTNET_INSTALL_DIR}/dotnet
 ENV PATH=$PATH:${DOTNET_INSTALL_DIR}
 
 #- Arm GNU Toolchain -----------------------------------------------------------
-ARG TOOLCHAIN_VERSION=16.2.rel1
+ARG TOOLCHAIN_VERSION=15.3.rel2
 ARG TOOLCHAIN_URL="https://gitlab.arm.com/api/v4/projects/tooling%2Fgnu-toolchains-for-arm/packages/generic/gnu-toolchain/$TOOLCHAIN_VERSION/arm-gnu-toolchain-$TOOLCHAIN_VERSION-x86_64-arm-none-eabi.tar.xz"
-ARG TOOLCHAIN_MD5="12d4e478edf48787c9b03f97d340278b"
+ARG TOOLCHAIN_MD5="210e49083d52ee650eca63d98b640b10"
 ARG TOOLCHAIN_INSTALL_DIR="/opt/gcc-arm-none-eabi"
 
 # Dependencies setup
